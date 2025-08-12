@@ -1,0 +1,24 @@
+.selected {
+    background-color: #fff3cd !important;
+    font-weight: bold;
+}
+.table-container {
+    margin-top: 20px;
+}
+.content-area {
+    padding: 20px;
+    border: 1px solid #dee2e6;
+    border-radius: 5px;
+    min-height: 150px;
+    background-color: #f8f9fa;
+    height: 100%;
+}
+.subtopic-column {
+    vertical-align: top;
+}
+.content-column {
+    width: 40%;
+}
+.table-fixed {
+    table-layout: fixed;
+}
